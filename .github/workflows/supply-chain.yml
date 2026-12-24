@@ -1,0 +1,19 @@
+name: supply-chain
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, edited]
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  supply-chain:
+    uses: leanish/leanish-development/.github/workflows/supply-chain.yml@7c225889eb69d2b1e72a52a99ac3063f550c5fda # v0.12.2
+    permissions:
+      contents: read
+    with:
+      java-version: "25"

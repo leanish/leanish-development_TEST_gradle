@@ -1,0 +1,10 @@
+{
+  "releaseAgeDays": 7,
+  "trustedPackages": {
+    "GitHub Actions": {
+      "owners": [
+        "leanish"
+      ]
+    }
+  }
+}
