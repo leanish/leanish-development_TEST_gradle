@@ -12,7 +12,7 @@ permissions:
 
 jobs:
   supply-chain:
-    uses: leanish/leanish-development/.github/workflows/supply-chain.yml@7c225889eb69d2b1e72a52a99ac3063f550c5fda # v0.12.2
+    uses: leanish/leanish-development/.github/workflows/supply-chain.yml@323c369f4d13adbc7bb2c0ff5b47bfb97618c90f # v0.13.0-rc.1
     permissions:
       contents: read
     with:
