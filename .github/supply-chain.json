@@ -6,5 +6,11 @@
         "leanish"
       ]
     }
+  },
+  "gradle": {
+    "builds": [],
+    "ignoreConfigurations": [
+      "example"
+    ]
   }
 }
