@@ -7,12 +7,14 @@ on:
     branches: [main]
   workflow_dispatch:
 
+  schedule:
+    - cron: 17 5 * * *
 permissions:
   contents: read
 
 jobs:
   supply-chain:
-    uses: leanish/leanish-development/.github/workflows/supply-chain.yml@a9cff8130f81ba2e93876949b64a7227a99536ad # v0.13.1
+    uses: leanish/leanish-development/.github/workflows/supply-chain.yml@3e2d1d6dfc31a0e79f34a0b3b63e3362dcf9fb40 # v0.14.0-rc.1
     permissions:
       contents: read
     with:
